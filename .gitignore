@@ -1,0 +1,13 @@
+x/
+out/
+tr/ui.tsv
+tr/vo_COSMO.tsv
+tr/vo_Dozer.tsv
+tr/vo_ECKO.tsv
+tr/vo_Finn.tsv
+tr/vo_Luna.tsv
+tr/vo_Selene.tsv
+tr/vo_Zane.tsv
+oodec
+__pycache__/
+*.zip
