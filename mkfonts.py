@@ -16,7 +16,7 @@ for p in sorted(glob.glob(f'{root}/{S}*.ufont')):
     name=os.path.basename(p)[:-6]; weight=name.split('-')[1]
     raw=open(p,'rb').read(); n=struct.unpack('<I',raw[:4])[0]; tail=raw[4+n:]
     tmp=f'{outroot}/_t.ttf'; open(tmp,'wb').write(raw[4:4+n])
-    f=TTFont(tmp); r=rob(W[weight])
+    f=TTFont(tmp,recalcTimestamp=False); r=rob(W[weight])
     su=f['head'].unitsPerEm; ru=r['head'].unitsPerEm
     cm=f.getBestCmap(); sh=f['hmtx']; rm=r['hmtx']; rc=r.getBestCmap()
     ys=f['OS/2'].sCapHeight/r['OS/2'].sCapHeight
